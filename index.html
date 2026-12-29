@@ -161,6 +161,8 @@
   .vol-row svg { width: 16px; height: 16px; }
   .vol-pct { min-width: 34px; text-align: right; color: var(--red-bright); font-size: 12px; }
 
+    
+  
     .full-page {
     display: none;
     position: fixed;
@@ -198,7 +200,9 @@
   }
   .page-body {
     flex: 1;
+    min-height: 0;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     padding: 12px 14px 20px;
     display: flex;
     flex-direction: column;
@@ -216,6 +220,27 @@
     font-weight: 900;
     cursor: pointer;
     text-align: center;
+  }
+  #searchInput {
+    width: 100%;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid var(--red-glow);
+    border-radius: 12px;
+    padding: 10px 12px;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+    outline: none;
+  }
+  #searchInput::placeholder { color: var(--muted); }
+  #searchInput:focus { border-color: var(--red-bright); }
+  .list-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-right: 2px;
   }
   .preset-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; flex-shrink: 0; }
   .preset-btn {
